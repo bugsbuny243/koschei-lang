@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Koschei Lang is now open source under the Apache License 2.0.** The compiler, runtime, Core Library, tools, documentation, examples and `kcage` are free for any use, commercial use included, and may be modified and redistributed. Koschei Forms (`products/forms/`) keeps its own commercial license. Rights granted earlier under the MIT License and the Koschei Lang License 1.0 are not revoked (`NOTICE`). Code contributions are accepted under Apache-2.0.
+
 ## 0.26.0 — 2026-11-26
 
 - **Hardening:** literal scope pinning now covers server bind addresses (`ServeRoot.allow`) and persistence files (`PersistRoot.allow`, compared in canonical form), so every broker domain is pinned where the program uses literals.
