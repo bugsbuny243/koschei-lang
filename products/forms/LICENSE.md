@@ -16,11 +16,9 @@ Licensee may:
       controls, for its own forms and for forms of its clients, including
       for commercial purposes;
   (b) change the Product for its own use;
-  (c) use Koschei Lang (the `koschei-lang` package) to run the Product,
-      without buying a separate Koschei Lang commercial license. This right
-      covers running the Product and changes to it only; writing other
-      programs in Koschei for commercial use still needs a Koschei Lang
-      license.
+  (c) use Koschei Lang (the `koschei-lang` package) to run the Product.
+      Koschei Lang itself is open source under the Apache License 2.0 and
+      needs no separate license for any use.
 
 2. UPDATES
 
@@ -89,10 +87,9 @@ Alan:
       formları ve müşterilerinin formları için, ticari amaçlar da dahil
       kurup çalıştırabilir;
   (b) Ürünü kendi kullanımı için değiştirebilir;
-  (c) Ürünü çalıştırmak için ayrıca Koschei Lang ticari lisansı almadan
-      Koschei Lang'i (`koschei-lang` paketi) kullanabilir. Bu hak yalnızca
-      Ürünü ve onun değiştirilmiş hâlini çalıştırmayı kapsar; Koschei ile
-      ticari amaçla başka programlar yazmak için Koschei Lang lisansı gerekir.
+  (c) Ürünü çalıştırmak için Koschei Lang'i (`koschei-lang` paketi)
+      kullanabilir. Koschei Lang'in kendisi Apache Lisansı 2.0 ile açık
+      kaynaktır ve hiçbir kullanım için ayrı lisans gerektirmez.
 
 2. GÜNCELLEMELER
 

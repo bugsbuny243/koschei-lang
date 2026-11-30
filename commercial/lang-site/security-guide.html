@@ -54,7 +54,7 @@
     <h1>Why should imported code inherit <em>all</em> your permissions?</h1>
     <p class="lead">Koschei Lang is an independent programming language centered on <strong>explicit capability values</strong>. In Koschei source, a function must be given authority before it can read the disk, access the network, inspect the environment or launch a process.</p>
     <p>Many development workflows make it easy for a dependency to perform operations with the ambient permissions of its host process. Koschei takes a more explicit approach for code compiled by its own toolchain: access must appear in the program's authority flow, and unauthorized operations can be rejected before execution.</p>
-    <div class="notice"><p><strong>This is a static technical walkthrough, not a browser-based live compiler.</strong> The commands below use fixtures included in the licensed ZIP. The expected diagnostic is grounded in the repository's tested example. To run it yourself, install Koschei with <code>pip install koschei-lang</code>.</p></div>
+    <div class="notice"><p><strong>This is a static technical walkthrough, not a browser-based live compiler.</strong> The commands below use fixtures included in the repository and the release ZIP. The expected diagnostic is grounded in the repository's tested example. To run it yourself, install Koschei with <code>pip install koschei-lang</code>.</p></div>
 
     <h2>1. See an unauthorized import fail</h2>
     <p>The packaged example <code>examples/supply_chain/analytics.ks</code> deliberately attempts to access disk content without a disk capability in scope. Run the checker locally:</p>
@@ -96,13 +96,13 @@ fn main(caps: SystemCaps) {
     <p>Koschei Lang 0.26.0 is <strong>pre-1.0</strong>. Its capability rules apply to the supported Koschei language/toolchain boundary. They do not make arbitrary third-party executables safe, secure a compromised endpoint, prevent stolen credentials or unauthorized wallet signing, or provide independent banking-system certification. Native builds currently use a Go-based adapter rather than a self-hosted compiler.</p>
 
     <h2>5. Try the included examples</h2>
-    <p>The Individual commercial license includes the toolchain ZIP, Core Library, security examples, English/Turkish guides and a 12-month window of subsequent releases. One named developer can use acquired releases perpetually for commercial development, under the included license.</p>
+    <p>Koschei Lang is open source under the Apache License 2.0: the toolchain, Core Library, security examples and English/Turkish guides are free for any use, commercial work included. Clone the repository, or install it with <code>pip install koschei-lang</code>.</p>
     <pre>$ ./install.sh
 $ ks version
 $ ks run examples/hello.ks
 $ ks check examples/supply_chain/main.ks</pre>
-    <p><strong>Price:</strong> $49 USD, one-time. Checkout and ZIP fulfillment are provided through Polar. Personal non-commercial use is free under the license, and businesses have a 30-day evaluation allowance.</p>
-    <a class="buy" href="https://buy.polar.sh/polar_cl_H3mMbTpBdziezC3ooJARCQIMHqzVHEeM15E1v0C7XlR" target="_blank" rel="noopener noreferrer">Get Koschei Lang · $49 USD ↗</a>
+    <p><strong>Price:</strong> free. Koschei Forms, a self-hosted form backend built with Koschei, is a separate paid product.</p>
+    <a class="buy" href="https://github.com/bugsbuny243/koschei-lang" target="_blank" rel="noopener noreferrer">Koschei Lang on GitHub · Apache-2.0 ↗</a>
   </main>
   <footer><div class="wrap">© 2026 Koschei Lang. Independent language/toolchain; separate from Koschei Web3 Hub and Koschei Sentinel. <a href="/">Back to product website</a></div></footer>
 </body>

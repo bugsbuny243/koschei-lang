@@ -30,7 +30,7 @@ password.
 - Hardened admin panel: escaped output, strict CSP, secure sessions
 - Docker image holding only the binary, or build it yourself with `ks build`
 - One purchase: run as many copies as you like, for you and your clients
-- 12 months of updates; Koschei Lang runtime included for running it
+- 12 months of updates; Koschei Lang itself is open source (Apache-2.0)
 
 Not for high-traffic sites: requests are answered one at a time. Run it behind
 a reverse proxy with HTTPS.
@@ -60,7 +60,7 @@ Port, dizin ve şifre yalnızca küçük bir aracı süreçtedir.
 - Sağlamlaştırılmış yönetim paneli: kaçışlı çıktı, sıkı CSP, güvenli oturum
 - Yalnızca binary'yi içeren Docker imajı ya da `ks build` ile kendiniz derleyin
 - Tek satın alma: kendiniz ve müşterileriniz için istediğiniz kadar kopya
-- 12 ay güncelleme; çalıştırmak için Koschei Lang lisansı dahil
+- 12 ay güncelleme; Koschei Lang açık kaynaktır (Apache-2.0)
 
 Yüksek trafikli siteler için değildir: istekler tek tek yanıtlanır. HTTPS'li bir
 reverse proxy arkasında çalıştırın.

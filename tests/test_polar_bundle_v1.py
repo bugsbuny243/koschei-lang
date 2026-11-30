@@ -18,6 +18,7 @@ TOP_LEVEL = {
     "LICENSE.tr.md",
     "LICENSING.md",
     "LICENSING.tr.md",
+    "NOTICE",
     "README.md",
     "README.tr.md",
     "RELEASE_NOTES.md",
@@ -91,12 +92,15 @@ class PolarBundleTests(unittest.TestCase):
             self.assertEqual(rejected.returncode, 1)
             self.assertIn("KS2401", rejected.stdout + rejected.stderr)
 
-    def test_english_and_turkish_price_tables_agree(self) -> None:
-        def prices(name: str) -> list[str]:
-            return re.findall(r"\*\*(\d+) USD\*\*", (ROOT / name).read_text(encoding="utf-8"))
-
-        self.assertEqual(prices("LICENSING.md"), ["49"])
-        self.assertEqual(prices("LICENSING.tr.md"), prices("LICENSING.md"))
+    def test_language_is_apache_licensed_in_both_languages(self) -> None:
+        license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
+        self.assertIn("Apache License", license_text)
+        self.assertIn("Version 2.0, January 2004", license_text)
+        for name in ("LICENSING.md", "LICENSING.tr.md", "LICENSE.tr.md"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("2.0", text, name)
+            self.assertNotIn("49 USD", text, name)
+        self.assertIn("products/forms", (ROOT / "NOTICE").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
