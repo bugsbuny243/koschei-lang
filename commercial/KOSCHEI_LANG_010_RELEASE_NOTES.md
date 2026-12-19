@@ -1,8 +1,20 @@
-# Koschei Lang 0.26.0 — Release Notes
+# Koschei Lang 0.27.0 — Release Notes
 
 **Product:** Koschei Lang (independent of Koschei Sentinel and Web3 Hub)  
-**Version:** 0.26.0  
+**Version:** 0.27.0  
 **Release line:** commercially licensed, pre-1.0 language/toolchain
+
+## New in 0.27.0
+
+- **Koschei Lang is open source under the Apache License 2.0.** The
+  compiler, runtime, Core Library, tools, docs and examples are free for any
+  use, commercial use included, and may be modified and redistributed.
+  Koschei Forms keeps its own commercial license.
+- **kcage (prototype).** `cage/` brings Koschei's capability manifest to any
+  program: a Python script, a Node tool, an AI agent's code. Landlock, a
+  network namespace with an allow-listing proxy, an empty environment and a
+  seccomp filter confine it to the paths, variables and hosts its manifest
+  names. linux/amd64, Linux 6.7+.
 
 ## New in 0.26.0
 

@@ -1,8 +1,20 @@
-# Koschei Lang 0.26.0 — Sürüm Notları
+# Koschei Lang 0.27.0 — Sürüm Notları
 
 **Ürün:** Koschei Lang (Koschei Sentinel ve Web3 Hub'dan bağımsız)  
-**Sürüm:** 0.26.0  
+**Sürüm:** 0.27.0  
 **Ürün hattı:** ticari lisanslı, 1.0 öncesi programlama dili ve araç zinciri
+
+## 0.27.0'da yeni
+
+- **Koschei Lang artık Apache Lisansı 2.0 ile açık kaynak.** Derleyici,
+  runtime, Core Library, araçlar, belgeler ve örnekler ticari kullanım dahil
+  her amaçla ücretsiz; değiştirilip dağıtılabilir. Koschei Forms kendi
+  ticari lisansıyla devam ediyor.
+- **kcage (prototip).** `cage/`, Koschei'nin yetki manifestini herhangi bir
+  programa getiriyor: bir Python betiği, bir Node aracı, bir yapay zeka
+  ajanının kodu. Landlock, izin listeli proxy'ye bağlı ağ namespace'i, boş
+  ortam ve seccomp filtresi programı manifestte yazan yollar, değişkenler ve
+  adreslerle sınırlar. linux/amd64, Linux 6.7+.
 
 ## 0.26.0'da yeni
 
