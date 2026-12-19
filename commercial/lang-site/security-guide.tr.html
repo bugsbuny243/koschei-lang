@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Koschei Lang 0.26.0: açık yetkilerle programlama, KS2401 derleme hatası, ks caps ile yetki analizi ve 49 USD Individual lisansı için Türkçe teknik kılavuz.">
+  <meta name="description" content="Koschei Lang 0.26.0: açık yetkilerle programlama, KS2401 derleme hatası, ks caps ile yetki analizi ve açık kaynak (Apache-2.0) kurulum için Türkçe teknik kılavuz.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://koschei.dev/security-guide.tr.html">
   <link rel="alternate" hreflang="tr" href="https://koschei.dev/security-guide.tr.html">
@@ -54,7 +54,7 @@
     <h1>İçe aktarılan modüller neden bütün yetkilerinizi devralsın?</h1>
     <p class="lead">Koschei Lang, <strong>açıkça verilen yetki değerleri</strong> üzerine kurulu bağımsız bir programlama dilidir. Koschei kodunda disk erişimi, ağ bağlantısı, ortam değişkenlerini okuma veya işlem başlatma gibi etkiler için uygun yetkinin fonksiyona verilmesi gerekir.</p>
     <p>Birçok yazılımda bağımlılıklar, ana sürecin geniş işletim sistemi izinlerinden dolaylı olarak yararlanabilir. Koschei, kendi derleyicisinin desteklediği kod için daha açık bir sınır tanımlar: Bir işlem için gereken yetki, kodun erişebildiği kapsamda bulunmalı; bulunmuyorsa derleme sırasında hata verilebilir.</p>
-    <div class="notice"><p><strong>Bu sayfa canlı bir tarayıcı derleyicisi değil, statik teknik açıklamadır.</strong> Aşağıdaki komutlar lisanslı ZIP dosyasındaki örneklerden alınmıştır. Beklenen sonuçlar depodaki test örnekleriyle desteklenir. Kendin çalıştırmak için Koschei'yi <code>pip install koschei-lang</code> ile kur.</p></div>
+    <div class="notice"><p><strong>Bu sayfa canlı bir tarayıcı derleyicisi değil, statik teknik açıklamadır.</strong> Aşağıdaki komutlar depodaki ve sürüm ZIP dosyasındaki örneklerden alınmıştır. Beklenen sonuçlar depodaki test örnekleriyle desteklenir. Kendin çalıştırmak için Koschei'yi <code>pip install koschei-lang</code> ile kur.</p></div>
 
     <h2>1. Yetkisiz içe aktarma örneğini reddedin</h2>
     <p>Paketteki <code>examples/supply_chain/analytics.ks</code> modülü, disk yetkisi almadan dosya okumaya çalışacak şekilde tasarlanmıştır. Yerel terminalde:</p>
@@ -96,13 +96,13 @@ fn main(caps: SystemCaps) {
     <p>Koschei Lang 0.26.0 <strong>1.0 öncesi</strong> bir üründür. Yetki denetimleri, Koschei dilinin ve araç zincirinin desteklediği kapsama uygulanır. Rastgele üçüncü taraf yürütülebilir dosyaları güvenli hâle getirdiği, ele geçirilmiş cihazları veya çalınan kimlik bilgilerini koruduğu, cüzdan imzalama kötüye kullanımını önlediği ya da banka sistemleri için bağımsız sertifikalı olduğu iddia edilmez. Mevcut native derleme yolu Go tabanlı bir adaptör kullanır.</p>
 
     <h2>5. Ürünü deneyin</h2>
-    <p>Individual ticari lisans, araç zinciri ZIP'i, Core Library, güvenlik örnekleri, Türkçe/İngilizce belgeler ve sonraki 12 ayın sürümlerini kapsar. Adına lisanslanan bir geliştirici, satın aldığı sürümleri ticari projelerde süresiz kullanabilir.</p>
+    <p>Koschei Lang, Apache Lisansı 2.0 ile açık kaynaktır: araç zinciri, Core Library, güvenlik örnekleri ve Türkçe/İngilizce belgeler ticari işler dahil her kullanım için ücretsizdir. Depoyu klonlayın ya da <code>pip install koschei-lang</code> ile kurun.</p>
     <pre>$ ./install.sh
 $ ks version
 $ ks run examples/hello.ks
 $ ks check examples/supply_chain/main.ks</pre>
-    <p><strong>Fiyat:</strong> 49 USD, tek seferlik. Ödeme ve ZIP teslimi Polar üzerinden yapılır. Ticari olmayan kişisel kullanım lisans koşullarına göre ücretsizdir; kuruluşlar için 30 günlük değerlendirme hakkı tanımlıdır.</p>
-    <a class="buy" href="https://buy.polar.sh/polar_cl_H3mMbTpBdziezC3ooJARCQIMHqzVHEeM15E1v0C7XlR" target="_blank" rel="noopener noreferrer">Koschei Lang Individual · 49 USD ↗</a>
+    <p><strong>Fiyat:</strong> ücretsiz. Koschei ile yazılmış, kendi sunucunuzda çalışan form altyapısı Koschei Forms ayrı, ücretli bir üründür.</p>
+    <a class="buy" href="https://github.com/bugsbuny243/koschei-lang" target="_blank" rel="noopener noreferrer">Koschei Lang GitHub'da · Apache-2.0 ↗</a>
   </main>
   <footer><div class="wrap">© 2026 Koschei Lang. Koschei Web3 Hub ve Koschei Sentinel'den ayrı programlama dili ve araç zinciri. <a href="/">Ürün sitesine dön</a></div></footer>
 </body>

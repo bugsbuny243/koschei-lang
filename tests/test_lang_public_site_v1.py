@@ -5,7 +5,8 @@ from pathlib import Path
 import re
 
 SITE = Path(__file__).resolve().parents[1] / "commercial" / "lang-site" / "index.html"
-POLAR = "https://buy.polar.sh/polar_cl_H3mMbTpBdziezC3ooJARCQIMHqzVHEeM15E1v0C7XlR"
+GITHUB = "https://github.com/bugsbuny243/koschei-lang"
+RETIRED_LANG_CHECKOUT = "https://buy.polar.sh/polar_cl_H3mMbTpBdziezC3ooJARCQIMHqzVHEeM15E1v0C7XlR"
 FORMS_CHECKOUT = "https://buy.polar.sh/polar_cl_9Lp5oi0qAmp3anHLNym6W6WqKuFc3SGnogy1Q3i2Yht"
 APP_CHECKOUTS = {
     "apps/quote": "https://buy.polar.sh/polar_cl_0GXMXm9h2z6MWFlKSmlkb3QCQFEiWRJMxUKEt2uraYg",
@@ -80,13 +81,14 @@ def test_bilingual_switch_and_all_site_anchors():
     assert "document.documentElement.lang=locale" in source
 
 
-def test_current_checkout_and_pricing_only():
+def test_open_source_license_and_links_only():
     source, p = parsed()
-    assert sum(x.get("href") == POLAR for x in p.links) >= 2
-    assert all(a.get("href") in (POLAR, FORMS_CHECKOUT, *APP_CHECKOUTS.values(), "/security-guide.html", "/play", "/agents", "/tools") or a.get("href", "").startswith(("#", "/tools?tool=")) for a in p.links)
-    for expected in ("$49", "49 USD", "One-time purchase", "12 months", "Perpetual", "Python 3.12+", "Go 1.24+"):
+    assert sum(x.get("href") == GITHUB for x in p.links) >= 2
+    assert RETIRED_LANG_CHECKOUT not in source
+    assert all(a.get("href") in (GITHUB, FORMS_CHECKOUT, *APP_CHECKOUTS.values(), "/security-guide.html", "/play", "/agents", "/tools") or a.get("href", "").startswith(("#", "/tools?tool=")) for a in p.links)
+    for expected in ("Apache-2.0", "Open source. Free for any use.", "pip install koschei-lang", "Python 3.12+", "Go 1.24+"):
         assert expected in source
-    for false_claim in ("49 EUR", "49€", "EVM-compatible", "hack-proof", "100x safer", "bank certified"):
+    for false_claim in ("$49", "49 USD", "proprietary", "EVM-compatible", "hack-proof", "100x safer", "bank certified"):
         assert false_claim not in source
 
 
@@ -132,7 +134,7 @@ def test_public_technical_guide_and_search_discovery():
     assert 'KS2401' in guide and 'pre-1.0' in guide
     assert 'not a browser-based live compiler' in guide
     assert 'Go-based adapter' in guide
-    assert 'https://buy.polar.sh/' in guide
+    assert GITHUB in guide and RETIRED_LANG_CHECKOUT not in guide
     assert 'EVM-compatible' not in guide and 'hack-proof' not in guide
     assert f'{hostname}/sitemap.xml' in robots
     assert f'{hostname}/security-guide.html' in sitemap
@@ -153,10 +155,10 @@ def test_localized_technical_article_and_structured_product_metadata():
     assert '<html lang="tr">' in tr
     assert 'hreflang="en"' in tr and 'hreflang="tr"' in tr
     assert 'hreflang="en"' in en and 'hreflang="tr"' in en
-    assert 'KS2401' in tr and '49 USD' in tr
+    assert 'KS2401' in tr and 'Apache' in tr and '49 USD' not in tr
     assert 'canlı bir tarayıcı derleyicisi değil' in tr
     assert 'Go tabanlı bir adaptör' in tr
-    assert 'https://buy.polar.sh/' in tr
+    assert GITHUB in tr and RETIRED_LANG_CHECKOUT not in tr
     assert '/security-guide.tr.html' in sitemap
     assert '/security-guide.tr.html' in nginx
     assert 'security-guide.tr.html' in docker
@@ -170,9 +172,9 @@ def test_localized_technical_article_and_structured_product_metadata():
     assert schema["name"] == "Koschei Lang"
     assert schema["softwareVersion"] == "0.26.0"
     assert schema["applicationCategory"] == "DeveloperApplication"
-    assert schema["offers"]["price"] == "49.00"
+    assert schema["offers"]["price"] == "0"
     assert schema["offers"]["priceCurrency"] == "USD"
-    assert schema["offers"]["url"] == POLAR
+    assert schema["offers"]["url"] == GITHUB
     assert schema.get("aggregateRating") is None
 
 

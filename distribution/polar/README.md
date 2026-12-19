@@ -5,7 +5,7 @@ your disk, network or environment unless you hand it a token. `ks run` checks
 a program completely before it runs, and `ks build` compiles the same program
 to a native binary that prints the same bytes.
 
-Free for personal use; commercial use needs a license (see `LICENSING.md`).
+Open source under the Apache License 2.0: free for any use (see `LICENSING.md`).
 
 ## Install
 
@@ -51,7 +51,7 @@ ks build examples/apps/integrity/main.ks -o integrity
 
 ## License
 
-Koschei Lang License 1.0: `LICENSE` (Turkish: `LICENSE.tr.md`). Prices and
-the difference between personal and commercial use: `LICENSING.md`.
+Apache License 2.0: `LICENSE` and `NOTICE` (Turkish summary: `LICENSE.tr.md`).
+Overview: `LICENSING.md`.
 
 Türkçe: `README.tr.md`

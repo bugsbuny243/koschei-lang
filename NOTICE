@@ -1,0 +1,12 @@
+Koschei Lang
+Copyright 2026 Onur Sel
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE),
+except for the following, which keep their own terms:
+
+  products/forms/   Koschei Forms, a commercial product (see
+                    products/forms/LICENSE.md)
+
+Earlier revisions of this repository were released under the MIT License
+(up to commit 30086337c6c8c56702436905810a75a17f5f891c) and under the
+Koschei Lang License 1.0. Rights granted under those terms are not revoked.

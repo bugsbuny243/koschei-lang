@@ -33,6 +33,7 @@ FILES = (
     ("commercial/KOSCHEI_LANG_010_RELEASE_NOTES_TR.md", "RELEASE_NOTES.tr.md"),
     ("LICENSE", "LICENSE"),
     ("LICENSE.tr.md", "LICENSE.tr.md"),
+    ("NOTICE", "NOTICE"),
     ("LICENSING.md", "LICENSING.md"),
     ("LICENSING.tr.md", "LICENSING.tr.md"),
     ("install.sh", "install.sh"),

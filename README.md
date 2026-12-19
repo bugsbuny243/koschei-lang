@@ -8,7 +8,7 @@ Koschei Lang is an independent programming language and library ecosystem for cy
 
 **Koschei Lang is sold and licensed separately from Koschei Sentinel and Koschei Web3 Hub.** Interoperability may use explicit SDKs, adapters and versioned contracts, but it does not create shared pricing, entitlement or runtime authority. See [the standalone product charter](https://github.com/bugsbuny243/koschei-lang/blob/main/docs/PRODUCT_CHARTER_LANG_V1.md) and [product direction](https://github.com/bugsbuny243/koschei-lang/blob/main/docs/PRODUCT_DIRECTION_2026-09-10.md).
 
-> **Source-available, not open source.** Koschei Lang is free to download, use and modify for personal, non-commercial purposes. Commercial use needs a perpetual commercial license (see [`LICENSING.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSING.md)). Redistribution of the toolchain is not permitted. See [`LICENSE`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE).
+> **Open source under the Apache License 2.0.** Use Koschei Lang for any purpose, commercial work included, and modify and redistribute it, free of charge. See [`LICENSE`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE) and [`NOTICE`](https://github.com/bugsbuny243/koschei-lang/blob/main/NOTICE).
 >
 > **Try it without installing:** [koschei.dev/play](https://koschei.dev/play)
 >
@@ -69,7 +69,7 @@ ks version
 
 From a clone, `./install.sh` puts Koschei in its own virtual environment, and `pip install .` installs it into an environment you manage yourself.
 
-Commercial license holders can also download a packaged release from the store on Polar.
+A packaged release ZIP is also available from the store on Polar.
 
 Your first program:
 
@@ -181,14 +181,14 @@ The protected-source/deception architecture is being hardened through staged att
 
 ## Licensing and distribution
 
-Koschei Lang is free for personal, non-commercial use. Commercial use needs a commercial license, paid once and valid without time limit, covering every version released within 12 months of purchase: 49 USD per developer. Programs written in Koschei, and the binaries `ks build` produces, belong to their authors. See [`LICENSING.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSING.md).
+Koschei Lang is open source under the Apache License 2.0 and free for any use, commercial use included. Programs written in Koschei, and the binaries `ks build` produces, belong to their authors. Koschei Forms (`products/forms/`) stays a commercial product with its own license. See [`LICENSING.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSING.md).
 
-Users download Koschei from its store on Polar (polar.sh). `python tools/polar_bundle_v1.py` builds that download, `dist/polar/koschei-lang-<version>.zip`: the `koschei` package, the installer, the license, the customer README (`distribution/polar/`), the language guide, the references and the examples it runs.
+Besides `pip install koschei-lang`, a packaged release is on the store on Polar (polar.sh). `python tools/polar_bundle_v1.py` builds that download, `dist/polar/koschei-lang-<version>.zip`: the `koschei` package, the installer, the license, the customer README (`distribution/polar/`), the language guide, the references and the examples it runs.
 
 ## Contributions
 
-Bug reports are welcome through GitHub issues. Report vulnerabilities privately, as [`SECURITY.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/SECURITY.md) describes. Code contributions are not accepted yet: contributor terms must be in place first so that ownership and commercial licensing stay unambiguous.
+Bug reports are welcome through GitHub issues. Report vulnerabilities privately, as [`SECURITY.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/SECURITY.md) describes. Code contributions are welcome under the Apache License 2.0: by opening a pull request you agree that your contribution is licensed under the same terms (inbound = outbound, Apache-2.0 section 5).
 
 ## License
 
-**Koschei Lang License 1.0** — free for personal use; commercial use needs a perpetual commercial license. See [`LICENSE`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE) (Turkish: [`LICENSE.tr.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE.tr.md)). Revisions previously released under the MIT License stay under the MIT License.
+**Apache License 2.0.** See [`LICENSE`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE) and [`NOTICE`](https://github.com/bugsbuny243/koschei-lang/blob/main/NOTICE) (Turkish summary: [`LICENSE.tr.md`](https://github.com/bugsbuny243/koschei-lang/blob/main/LICENSE.tr.md)). Koschei Forms (`products/forms/`) has its own commercial license. Rights granted for earlier revisions under the MIT License or the Koschei Lang License 1.0 are not revoked.

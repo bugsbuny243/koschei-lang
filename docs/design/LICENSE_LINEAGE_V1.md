@@ -26,6 +26,10 @@ For technical due diligence, the source-control boundary is therefore:
 
 Important limitation: Git history proves the license file changed at this point. It does **not** independently prove which historical commits were actually made public, downloaded, mirrored, packaged, or separately licensed. A buyer data room should retain release/publication evidence for that question.
 
+## Apache License 2.0 (2026-11-30)
+
+The owner relicensed Koschei Lang under the Apache License 2.0 (`LICENSE`, `NOTICE`). Koschei Forms (`products/forms/`) is excluded and keeps its own commercial license (`products/forms/LICENSE.md`). Rights granted earlier under the MIT License and under the Koschei Lang License 1.0 are not revoked; `NOTICE` records both. The sections below describe the earlier terms.
+
 ## Koschei Lang License 1.0 (2026-10-27)
 
 The owner chose to sell commercial licenses instead of the whole project. The proprietary notice in `LICENSE` was replaced by the Koschei Lang License 1.0 (English `LICENSE`, Turkish `LICENSE.tr.md`): personal, non-commercial use is free; commercial use needs a perpetual license covering versions released within 12 months of purchase; the Software itself may not be redistributed. Section 6 of that license keeps the historical MIT grants exactly as the proprietary notice did, so the MIT boundary below is unchanged. The section that follows describes the proprietary notice that applied from `661798a8...` until this change.

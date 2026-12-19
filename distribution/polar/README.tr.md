@@ -6,7 +6,7 @@ değişkenlerinize dokunamaz. `ks run` bir programı çalıştırmadan önce
 tamamen denetler; `ks build` aynı programı aynı baytları yazdıran native bir
 ikiliye derler.
 
-Kişisel kullanım ücretsizdir; ticari kullanım için lisans gerekir
+Apache Lisansı 2.0 ile açık kaynaktır: her kullanım için ücretsizdir
 (`LICENSING.tr.md`).
 
 ## Kurulum
@@ -53,7 +53,7 @@ ks build examples/apps/integrity/main.ks -o integrity
 
 ## Lisans
 
-Koschei Lang Lisansı 1.0: `LICENSE.tr.md` (İngilizcesi `LICENSE`). Fiyatlar
-ve kişisel ile ticari kullanım arasındaki fark: `LICENSING.tr.md`.
+Apache Lisansı 2.0: `LICENSE` ve `NOTICE` (Türkçe özet: `LICENSE.tr.md`).
+Genel bakış: `LICENSING.tr.md`.
 
 English: `README.md`
