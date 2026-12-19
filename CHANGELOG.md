@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.27.0 — 2026-12-19
 
 - **Koschei Lang is now open source under the Apache License 2.0.** The compiler, runtime, Core Library, tools, documentation, examples and `kcage` are free for any use, commercial use included, and may be modified and redistributed. Koschei Forms (`products/forms/`) keeps its own commercial license. Rights granted earlier under the MIT License and the Koschei Lang License 1.0 are not revoked (`NOTICE`). Code contributions are accepted under Apache-2.0.
+- `cage/`: kcage prototype, running any program under a Koschei-style capability manifest (Landlock, network namespace with an allow-listing proxy, empty environment, seccomp for AF_UNIX sockets, chmod/chown/xattr and io_uring).
 
 ## 0.26.0 — 2026-11-26
 
